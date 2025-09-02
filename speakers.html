@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Committees - Conference</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0a1225;
+      color: #fff;
+    }
+
+    header {
+      background: #004aad;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #0066cc;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      color: #4da6ff;
+      margin-bottom: 20px;
+    }
+
+    .speakers-container {
+      display: flex;           /* يجعل المتحدثين جنب بعض */
+      justify-content: center; /* توسيطهم في الصفحة */
+      gap: 20px;               /* مسافة بين المتحدثين */
+      flex-wrap: wrap;         /* يسمح بالانتقال لسطر ثاني إذا الشاشة صغيرة */
+      margin: 40px 20px;       /* مسافة من الأعلى والأسفل */
+    }
+
+    .speaker {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .speaker img {
+      border-radius: 10px;
+      max-width: 200px;
+      height: auto;
+    }
+
+    .speaker h3 {
+      margin: 10px 0 5px;
+    }
+
+    .speaker p {
+      font-size: 14px;
+      color: #fff; /* يظهر على الخلفية الداكنة */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Speakers</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Workshops.html">Workshops</a>
+  </nav>
+
+<div class="container">
+  <h2>
+    Personalized Medicine and PCR Technologies :<br></h2>
+    Real-Time PCR Hands-On (Infectious diseases: COVID-19 as an Example) <br>
+    with Digital PCR Insights
+  
+  </div>
+
+  <div class="speakers-container">
+    <div class="speaker">
+      <img src="s1.jpg" alt="Walaa Elgazzar" width="200">
+      <h3>Walaa Elgazzar</h3>
+      <p>Associate Professor in Medical </p>
+       <p>Biochemistry and Molecular Biology</p>
+    </div>
+
+    <div class="speaker">
+      <img src="s2.jpg" alt="Nisreen Himsawi" width="200">
+      <h3>Nisreen Himsawi</h3>
+      <p>MSc Medical Laboratory Sciences</p>
+      <p>Biochemistry and Molecular Biology lab Supervisor</p>
+    </div>
+  </div>
+</body>
+</html>
